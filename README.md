@@ -39,7 +39,7 @@ The three battery LEDs go out as the voltage drops below 25.5 V (green), 23.5 V 
 
 ## Serial commands
 
-57600 baud, one command per line. Upper/lower case and spaces don't matter.
+57600 baud, one command per line. Upper/lower case and spaces don't matter. `CBI_DPL_Serial_Commands.xlsx` lists every command in more detail, with example replies.
 
 | Command | What it does |
 |---|---|
