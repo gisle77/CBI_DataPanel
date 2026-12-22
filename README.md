@@ -4,6 +4,10 @@ Arduino sketch that animates R2-D2's Charge Bay Indicator (CBI) and Data Panel (
 
 Current version: **2.8.1**
 
+## Simulator
+
+`simulator/index.html` shows how both panels look in each mode and during the `SHORT` effect, with no hardware needed. Download the file and open it in any web browser. It uses the sketch's own patterns and default speeds.
+
 ## What you need
 
 - Arduino Pro Mini, **5 V / 16 MHz** (ATmega328P). The battery monitor settings assume 5 V, so don't use a 3.3 V board.
